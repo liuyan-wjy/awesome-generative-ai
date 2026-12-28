@@ -431,6 +431,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [AIVA](https://www.aiva.ai/) - AI-based music generation assistant. Choose from 250+ styles.
 - [Suno AI](https://suno.com/) - Anyone can make great music. No instrument needed, just imagination. From your mind to music.
 - [Udio](https://www.udio.com/) - Discover, create, and share music with the world.
+- [Lyria 4 Music](https://lyria4music.com/) - Independent 48 kHz browser studio for Google DeepMind's official lyria-4 API featuring stateful multi-turn chorus and stem editing, lossless WAV export, and instrumental audio references.
 
 ## Other
 
